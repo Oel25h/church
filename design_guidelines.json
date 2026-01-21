@@ -1,0 +1,128 @@
+{
+  "project_name": "Church Management System",
+  "design_philosophy": {
+    "name": "The Modern Parish",
+    "core_values": [
+      "Warmth over Coolness",
+      "Community over Corporation",
+      "Clarity over Complexity",
+      "Tradition meets Modernity"
+    ],
+    "anti_patterns": [
+      "NO Purple, Violet, or Indigo colors",
+      "NO Dark Mode (Light Mode Only)",
+      "NO Gradients (Use solid, flat colors)",
+      "NO Glassmorphism (Use solid backgrounds with subtle borders)",
+      "NO 'Tech Startup' aesthetic (Avoid cold grays and bright neons)"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Merriweather, serif",
+      "body": "Inter, sans-serif",
+      "accents": "Lora, serif"
+    },
+    "usage_rules": {
+      "h1": "text-4xl font-serif font-bold text-primary tracking-tight",
+      "h2": "text-3xl font-serif font-semibold text-primary",
+      "h3": "text-2xl font-serif font-medium text-foreground",
+      "body": "text-base font-sans text-foreground/80 leading-relaxed",
+      "caption": "text-sm font-sans text-muted-foreground uppercase tracking-wider",
+      "quote": "text-lg font-serif italic text-secondary-foreground/80"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#1e3a5f",
+      "primary_foreground": "#ffffff",
+      "secondary": "#d4a84b",
+      "secondary_foreground": "#1e3a5f",
+      "background": "#faf9f7",
+      "foreground": "#2d3748",
+      "muted": "#f0efe9",
+      "muted_foreground": "#64748b",
+      "accent": "#e2e8f0",
+      "accent_foreground": "#1e3a5f",
+      "destructive": "#e07a5f",
+      "destructive_foreground": "#ffffff",
+      "success": "#7c9885",
+      "success_foreground": "#ffffff",
+      "border": "#e2e8f0",
+      "input": "#ffffff",
+      "ring": "#1e3a5f"
+    },
+    "semantic_mapping": {
+      "navy_blue": "Primary Brand Color (Headers, Primary Buttons)",
+      "warm_gold": "Secondary Brand Color (Highlights, Accents, Active States)",
+      "soft_white": "App Background (The 'Parchment' canvas)",
+      "charcoal": "Main Text Color (High readability)",
+      "sage_green": "Success States, Positive Trends, 'Safe' Actions",
+      "warm_coral": "Destructive Actions, Alerts, Errors"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-10",
+      "section_gap": "gap-8",
+      "item_gap": "gap-4"
+    },
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "card_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+    },
+    "border_radius": {
+      "default": "rounded-md",
+      "card": "rounded-lg",
+      "button": "rounded-md"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/90",
+      "outline": "border-2 border-primary text-primary hover:bg-primary/5",
+      "ghost": "hover:bg-muted text-foreground"
+    },
+    "cards": {
+      "style": "bg-white border border-border shadow-sm hover:shadow-md transition-shadow duration-200",
+      "header": "border-b border-border/50 p-4 bg-muted/30"
+    },
+    "inputs": {
+      "style": "bg-white border-input focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
+    },
+    "navigation": {
+      "sidebar": "bg-white border-r border-border h-screen sticky top-0",
+      "active_link": "bg-muted text-primary font-medium border-r-2 border-primary"
+    }
+  },
+  "visual_assets": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width-1.5"
+    },
+    "images": {
+      "login_background": "https://images.unsplash.com/photo-1612648661702-99748bdd1cf7?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "church_exterior": "https://images.unsplash.com/photo-1613155251873-0f158ee55a49?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "community_gathering": "https://images.unsplash.com/photo-1725352118061-3da248f1826d?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "small_group": "https://images.unsplash.com/photo-1671055997465-10aa1cc908e1?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. UPDATE TAILWIND CONFIG: Replace the default color palette in `tailwind.config.js` with the hex codes provided in the `colors` section of this JSON.",
+    "2. FONT SETUP: Import 'Merriweather' and 'Inter' from Google Fonts in `index.css`.",
+    "3. SHADCN CUSTOMIZATION: When using Shadcn components, override the default 'zinc' or 'slate' styles to match the 'Warm Parish' theme. Use `border-stone-200` instead of `border-slate-200`.",
+    "4. NO DARK MODE: Hardcode the app to Light Mode. Remove any dark mode toggles.",
+    "5. DATA-TESTID: Ensure every interactive element (buttons, inputs, links) has a `data-testid` attribute.",
+    "6. PHOTO UPLOAD: Implement simple Base64 encoding for image uploads (Member profiles). Do not set up complex S3 buckets.",
+    "7. PRINT VIEW: For 'Giving Statements', create a specific route that renders a clean, print-friendly HTML layout (minimal styling, black text on white).",
+    "8. NOTIFICATIONS: Implement an in-app notification center (bell icon) using a simple polling or state-based mechanism."
+  ],
+  "universal_guidelines": [
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 'sonner' for toast notifications.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports."
+  ]
+}
